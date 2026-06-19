@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>欧亿体育 · 信息索引</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fafaf9;
+            color: #1c1c1e;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.7;
+            padding: 3rem 1.5rem;
+        }
+
+        .page {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        /* 标题层级 */
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            margin-bottom: 0.2rem;
+            color: #121212;
+        }
+
+        .subhead {
+            font-size: 1rem;
+            color: #6b6b6b;
+            border-bottom: 1px solid #e0ddd7;
+            padding-bottom: 2rem;
+            margin-bottom: 2.8rem;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-top: 3rem;
+            margin-bottom: 1.2rem;
+            padding-left: 0.5rem;
+            border-left: 3px solid #9b8b7a;
+            color: #2a2a2a;
+        }
+
+        h3 {
+            font-size: 1.05rem;
+            font-weight: 500;
+            margin-top: 1.8rem;
+            margin-bottom: 0.6rem;
+            color: #3b3b3b;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            color: #2e2e30;
+        }
+
+        a {
+            color: #3a6186;
+            text-decoration: none;
+            border-bottom: 1px solid #d3d9e3;
+            transition: border-color 0.15s;
+        }
+
+        a:hover {
+            border-bottom-color: #3a6186;
+        }
+
+        /* 目录卡片 */
+        .index-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin: 2rem 0 2.5rem;
+        }
+
+        .index-card {
+            background: #ffffff;
+            border: 1px solid #eae8e3;
+            border-radius: 10px;
+            padding: 1.2rem 1rem;
+            transition: box-shadow 0.2s;
+        }
+
+        .index-card:hover {
+            box-shadow: 0 4px 14px rgba(0,0,0,0.04);
+        }
+
+        .index-card .card-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: #9b8b7a;
+            margin-bottom: 0.3rem;
+        }
+
+        .index-card .card-title {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #1e1e1e;
+            margin-bottom: 0.2rem;
+        }
+
+        .index-card .card-desc {
+            font-size: 0.875rem;
+            color: #5e5e5e;
+        }
+
+        /* 说明 / 提示区块 */
+        .info-box {
+            background: #f4f2ef;
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 2.2rem 0;
+        }
+
+        .info-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .tip-box {
+            background: #ffffff;
+            border: 1px solid #dad7d0;
+            border-left: 4px solid #9b8b7a;
+            border-radius: 0 10px 10px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+
+        .faq-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .faq-item strong {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.25rem;
+            color: #2a2a2a;
+        }
+
+        .faq-item p {
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e2dfd9;
+            margin: 2.5rem 0 1.5rem;
+        }
+
+        .footnote {
+            font-size: 0.85rem;
+            color: #7a7a7a;
+            margin-top: 2.8rem;
+        }
+
+        /* 响应式 */
+        @media (max-width: 500px) {
+            body {
+                padding: 1.8rem 1.2rem;
+            }
+            h1 {
+                font-size: 1.7rem;
+            }
+            .index-grid {
+                grid-template-columns: 1fr;
+                gap: 0.8rem;
+            }
+            .info-box {
+                padding: 1.2rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <h1>欧亿体育 · 知识索引</h1>
+        <div class="subhead">对于希望快速了解平台用途的用户，以下内容提供结构化的信息参考</div>
+
+        <p>
+            当用户第一次接触到「<a href="https://app-ouyi.com">欧亿体育</a>」这个名称时，往往首先想确认它属于哪一类服务。从名称和实际功能来看，它指向一个围绕体育内容与数据交互的平台，其涉及的范畴包括赛事资讯、运动数据整合以及参与方式引导。
+        </p>
+        <p>
+            为了减少信息差，本文档以目录感为线索，将相关知识分为几个基本板块：平台定位与典型功能、使用场景与提示、以及常见疑问摘要。你可以根据兴趣按板块查阅。
+        </p>
+
+        <!-- 目录卡片 -->
+        <div class="index-grid">
+            <div class="index-card">
+                <div class="card-label">板块 A</div>
+                <div class="card-title">平台定位</div>
+                <div class="card-desc">主要服务领域及内容方向</div>
+            </div>
+            <div class="index-card">
+                <div class="card-label">板块 B</div>
+                <div class="card-title">功能概览</div>
+                <div class="card-desc">赛事、数据、交互模块简述</div>
+            </div>
+            <div class="index-card">
+                <div class="card-label">板块 C</div>
+                <div class="card-title">使用场景</div>
+                <div class="card-desc">适合哪些用户及日常切入方式</div>
+            </div>
+            <div class="index-card">
+                <div class="card-label">板块 D</div>
+                <div class="card-title">提示 & FAQ</div>
+                <div class="card-desc">常见疑问及操作参考</div>
+            </div>
+        </div>
+
+        <h2>一、平台定位与内容边界</h2>
+        <p>
+            <a href="https://app-ouyi.com">欧亿体育</a> 并不是一个单一的资讯站，而是融合了体育数据展示、赛事信息整理及用户参与路径的综合型平台。其内容侧重呈现体育项目的实时动态、历史数据对比以及辅助决策的信息框架。
+        </p>
+        <p>
+            从设计意图来看，它希望成为用户快速获取体育相关信息的参照点，但不代替官方赛事组织或数据机构的原始发布。因此，所有信息的准确度与时效性仍应以源头数据为准。
+        </p>
+
+        <h2>二、功能模块简述</h2>
+        <div class="info-box">
+            <p><strong>赛事信息面板</strong> — 覆盖多个主流体育项目，提供赛事进程、比分变化及队伍状态参考。</p>
+            <p><strong>数据统计区</strong> — 以结构化表格或可视化形式呈现历史交锋记录、赛季累计数据等。</p>
+            <p><strong>交互入口</strong> — 平台设有统一的操作引导，用户可根据自身需求选择对应的功能路径。</p>
+        </div>
+        <p>
+            这些模块彼此独立又相互关联，用户可以在不同板块之间切换，以获取更完整的视图。例如，先查阅某支球队的历史数据，再进入赛事信息面板了解当前赛况。
+        </p>
+
+        <h2>三、典型使用场景</h2>
+        <p>
+            假设你是一名体育爱好者，想快速了解某场即将开始的比赛的相关背景。你可以通过平台的数据统计区查看两队过往交锋记录，再进入赛事信息面板确认最新动态。整个过程不需要跳转多个外部页面。
+        </p>
+        <p>
+            如果你是数据研究者或内容编辑，则可以借助平台的结构化信息作为参考素材，再结合其他权威数据源进行交叉验证。平台本身不提供分析与预测结论，而是提供原始数据与信息罗列。
+        </p>
+
+        <h2>四、提示与注意事项</h2>
+        <div class="tip-box">
+            <p><strong>信息甄别建议</strong> — 由于体育数据更新频繁，建议用户在使用时留意每条信息的时间戳与来源标注。如遇关键数据，请以官方渠道为准。</p>
+            <p><strong>访问路径</strong> — 直接通过浏览器访问 <a href="https://app-ouyi.com">欧亿体育</a> 即可进入主界面。平台不要求安装额外软件，但建议保持浏览器为最新版本以获得完整布局。</p>
+        </div>
+
+        <h2>五、常见疑问摘要 (FAQ)</h2>
+        <div class="faq-item">
+            <strong>Q1: 这个平台是否需要注册才能使用？</strong>
+            <p>平台内部分信息板块可直接浏览，部分交互功能可能需要创建账号。具体以页面实际提示为准。</p>
+        </div>
+        <div class="faq-item">
+            <strong>Q2: 数据更新频率是怎样的？</strong>
+            <p>主流赛事的数据通常在比赛结束后数分钟内更新，历史数据则按赛季或周期进行归档。建议高峰期适当刷新。</p>
+        </div>
+        <div class="faq-item">
+            <strong>Q3: 是否覆盖所有体育项目？</strong>
+            <p>平台目前涵盖篮球、足球、网球、电竞等十余个常见项目，但并非全覆盖。未收录的项目可能在后续更新中增加。</p>
+        </div>
+        <div class="faq-item">
+            <strong>Q4: 移动端体验如何？</strong>
+            <p>页面已做响应式适配，手机浏览器下可以正常操作。部分复杂表格建议横屏查看。</p>
+        </div>
+
+        <hr>
+        <div class="footnote">
+            本页面为信息索引型介绍，仅整理公开可查的功能方向与使用常识，不构成任何操作引导或服务承诺。如需深入使用，请直接访问 <a href="https://app-ouyi.com">欧亿体育</a> 并参考站内说明。
+        </div>
+    </div>
+</body>
+</html>
